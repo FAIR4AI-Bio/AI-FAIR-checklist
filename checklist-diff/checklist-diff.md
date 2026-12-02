@@ -4,7 +4,7 @@ main: 101 rows → branch: 89 rows. Rows paired by meaning (all item names chang
 
 ## Summary
 
-| # | Old item(s) (main) | New item (branch) |
+| # | item (original term, semicolon indicates combination of items) | [Evaluator item terms](https://github.com/FAIR4AI-Bio/evaluator/blob/2ca5b9998a4163fa4e4ce790d5318ad0afdd3790/CHECKLIST.csv) |
 |---|---|---|
 | 1 | title (or pretty name (IO)) | Descriptive Dataset Title |
 | 2 | summary/abstract; Summary; Content (IO) | Comprehensive Dataset Abstract |
